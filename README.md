@@ -4,35 +4,34 @@
 
 # L I N E R
 
-**A tactile, mobile-first social music review journal built around Vinyl LP sleeves, CD jewel cases, and Y2K hi-fi aesthetics.**
+**A tactile, mobile-first social music review journal.**
 
 [![Expo SDK 58](https://img.shields.io/badge/Expo-SDK%2058-151412?style=flat-square&logo=expo&logoColor=F5F4F0)](https://expo.dev)
 [![React Native](https://img.shields.io/badge/React%20Native-0.88-E83A1E?style=flat-square&logo=react&logoColor=FFFFFF)](https://reactnative.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF)](https://www.typescriptlang.org)
 [![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20RLS-3ECF8E?style=flat-square&logo=supabase&logoColor=151412)](https://supabase.com)
 [![Languages](https://img.shields.io/badge/i18n-EN%20%7C%20PT--BR-F59E0B?style=flat-square)](#internationalization)
-[![Zero AI Art](https://img.shields.io/badge/Artwork-100%25%20Pure%20SVG%20%26%20Real%20Metadata-151412?style=flat-square)](#design-philosophy)
 
-[**Live Web / Mobile PWA**](https://lorenzohzz-liner.expo.app) · [**Security Audit**](docs/SECURITY.md) · [**Quick Start**](#quick-start)
+[**Live Web / Mobile PWA**](https://lorenzohzz-liner.expo.app) · [**Quick Start**](#quick-start)
 
 </div>
 
 > [!IMPORTANT]
 > **Private Personal Project Disclosure**
 >
-> **LINER** is a **private personal project** created and maintained for personal use, creative experimentation, and portfolio showcase. This repository is published publicly so others can explore the architecture, design system, and implementation — it is **not** a commercial product, public SaaS service, or actively supported open-source platform. Live demo links and backend infrastructure belong to the author's personal environment and may change or be reset at any time.
+> **LINER** is a **private personal project** created and maintained for personal use, creative experimentation, and portfolio showcase. This repository is published publicly so others can explore the architecture, design system, and implementation. It is **not** a commercial product, public SaaS service, or actively supported open-source platform. Live demo links and backend infrastructure belong to the author's personal environment and may change or be reset at any time.
 
 ---
 
 <div align="center">
-  <img src="docs/media/liner-mobile-hero.png" alt="LINER Mobile Showcase — Acrylic Theme, Midnight Home, and 9:16 Recap Studio" width="100%" />
+  <img src="docs/media/liner-mobile-hero.png" alt="LINER Mobile Showcase: Acrylic Theme, Midnight Home, and 9:16 Recap Studio" width="100%" />
 </div>
 
 ---
 
 ## Mobile Walkthrough Demo
 
-*Captured directly from the live app in Demo Mode (zero mockups, zero AI-generated imagery).*
+*Captured directly from the live app in Demo Mode.*
 
 <div align="center">
   <img src="docs/media/liner-mobile-demo.gif" alt="LINER Animated Mobile App Walkthrough" width="380" />
@@ -45,11 +44,11 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="docs/media/mobile-home-midnight.png" alt="Home — Midnight Theme" width="220" /><br />
+      <img src="docs/media/mobile-home-midnight.png" alt="Home (Midnight Theme)" width="220" /><br />
       <sub><strong>Home (Midnight)</strong><br />Ready to Review, Spin Later &amp; Vinyl/CD shelf</sub>
     </td>
     <td align="center" width="25%">
-      <img src="docs/media/mobile-home-acrylic.png" alt="Home — Acrylic Theme" width="220" /><br />
+      <img src="docs/media/mobile-home-acrylic.png" alt="Home (Acrylic Theme)" width="220" /><br />
       <sub><strong>Home (Acrylic)</strong><br />Warm light tactile hardware mode</sub>
     </td>
     <td align="center" width="25%">
@@ -100,7 +99,7 @@ LINER reimagines music logging (in the spirit of Letterboxd) through the tactile
 - **Two Physical Formats:** Albums appear as **Vinyl LP** sleeves with a grooved vinyl disc peeking out; singles/tracks appear as **CD Jewel Cases** with a ribbed spine and holographic iridescent disc.
 - **Tap-to-Spin Audio Previews:** Tapping any disc plays a 30-second audio snippet while smoothly spinning the record with `react-native-reanimated` (works on Android, iOS, and iOS Safari PWA via gesture-primed `HTMLAudioElement`).
 - **Dual Hardware Themes:** Switch effortlessly between **Acrylic** (warm matte paper `#F5F4F0`) and **Midnight** (deep hi-fi deck `#0C0C0E`), united by **Signal Vermilion** (`#E83A1E`) and VFD amber accents.
-- **Zero AI-Generated Images:** Every graphic element — logo, discs, jewel cases, generative fallback sleeves, taste-match rings, and all 14 avatar borders — is drawn procedurally in pure SVG (`react-native-svg`). Real release covers come strictly from Spotify, iTunes, and MusicBrainz metadata.
+- **Zero AI-Generated Images:** Every graphic element (logo, discs, jewel cases, generative fallback sleeves, taste-match rings, and all 14 avatar borders) is drawn procedurally in pure SVG (`react-native-svg`). Real release covers come strictly from Spotify, iTunes, and MusicBrainz metadata.
 
 ---
 
@@ -123,11 +122,11 @@ LINER reimagines music logging (in the spirit of Letterboxd) through the tactile
 - **Recap Story Studio (`9:16` & `1:1`):** Generate monthly or all-time recaps across 3 presets (**Jewel Case**, **Receipt**, **Shelfie**), filter by **All / Albums / Songs**, pick your **Featured Cover**, and export high-res PNGs framed inside Instagram Stories safe zones (top ~250px / bottom ~300px clearance).
 - **1-Tap Review Story Cards:** Share any individual liner note straight from the feed or release page.
 - **Color-Customizable Android Home Screen Widgets:** Built with `react-native-android-widget`:
-  - **LINER — Recent Spins:** Compact mode shows your last listened release for 1-tap review; expanded mode displays a horizontal grid of recent listens.
-  - **LINER — Activity:** Live feed of likes, comments, and followers right on your Android home screen, with customizable theme colors & live preview in Settings.
+  - **LINER: Recent Spins:** Compact mode shows your last listened release for 1-tap review; expanded mode displays a horizontal grid of recent listens.
+  - **LINER: Activity:** Live feed of likes, comments, and followers right on your Android home screen, with customizable theme colors & live preview in Settings.
 
 ### Safety, Privacy & Internationalization
-- **Database-Enforced Safety:** Bidirectional blocking, keyword muting, content reporting (`content_reports`), and strict Postgres Row-Level Security across all 14 tables (see [`docs/SECURITY.md`](docs/SECURITY.md)).
+- **Database-Enforced Safety:** Bidirectional blocking, keyword muting, content reporting (`content_reports`), and strict Postgres Row-Level Security across all 14 tables.
 - <a id="internationalization"></a>**Bilingual (`EN` & `PT-BR`):** Automatically detects the device locale via `expo-localization` on first launch, with instant in-app switching in Settings and localized Supabase Auth email templates (`supabase/templates/`).
 
 ---
@@ -182,13 +181,12 @@ flowchart LR
 ## Repository Structure
 
 ```text
-c:\music-review-app
+liner/
 ├── index.ts                      # Entry point (registers Expo Router + Android Widget task handler)
 ├── app.json                      # Expo config, plugins, permissions & Android widget declarations
 ├── eas.json                      # EAS Build (Android preview/production) & Hosting profiles
 ├── assets/                       # App icons + pure SVG LINER brand mark
 ├── docs/
-│   ├── SECURITY.md               # Full pre-publication security audit & RLS documentation
 │   └── media/                    # Real mobile/desktop screenshots & animated walkthrough GIF
 ├── src/
 │   ├── app/                      # Expo Router screens (tabs, item/[id], artist/[id], user/[handle], etc.)
@@ -214,7 +212,7 @@ c:\music-review-app
 - **Node.js 20+** and `npm`
 - **Expo Go** (for quick preview) or an **EAS Development / Preview Build** (required for Android home screen widgets and native SecureStore/OAuth testing)
 
-### Option A — Instant Local Demo Mode (Zero Configuration)
+### Option A: Instant Local Demo Mode (Zero Configuration)
 
 LINER runs out of the box with zero backend keys using rich local seed data and persistent local state:
 
@@ -227,7 +225,7 @@ npx expo start
 
 Press `w` to open on Web, `a` for Android emulator, or scan the QR code on your phone. Click **Continue in Demo Mode** on the welcome screen to explore immediately.
 
-### Option B — Full Cloud Sync (Supabase + Optional Spotify PKCE)
+### Option B: Full Cloud Sync (Supabase + Optional Spotify PKCE)
 
 1. **Create a `.env` file** from the template:
    ```bash
@@ -247,13 +245,13 @@ Press `w` to open on Web, `a` for Android emulator, or scan the QR code on your 
    - `007`–`010`: Album per-track ratings, Activity notifications & Spin Later, Favorite Artists, 6 Pride borders
    - `011`: Legacy permissive RLS cleanup & least-privilege table scoping
 
-3. **Optional — Spotify Listening Sync (PKCE OAuth):**
+3. **Optional: Spotify Listening Sync (PKCE OAuth):**
    In the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard), create an app and add these Redirect URIs (no client secret needed):
    - `liner://spotify-callback`
    - `http://127.0.0.1:8081/spotify-callback`
    - `https://<your-hosted-web-domain>/spotify-callback`
 
-4. **Optional — Bilingual Auth Emails:**
+4. **Optional: Bilingual Auth Emails:**
    Copy the HTML templates in [`supabase/templates/`](supabase/templates/) into **Supabase Dashboard → Authentication → Emails**.
 
 ---
@@ -263,7 +261,7 @@ Press `w` to open on Web, `a` for Android emulator, or scan the QR code on your 
 ```bash
 npm run typecheck   # TypeScript check (tsc --noEmit)
 npm run lint        # Expo ESLint check
-npm test            # Run automated unit & security probe tests (42 tests)
+npm test            # Run automated unit & probe tests (42 tests)
 ```
 
 ### Building with EAS
@@ -278,15 +276,6 @@ npx eas-cli@latest deploy
 
 ---
 
-## Security
-
-Before publishing this repository, LINER underwent a comprehensive security audit covering secrets hygiene, Supabase Row-Level Security across all 14 tables, Storage bucket enforcement, Spotify PKCE OAuth state/redirect validation, and production npm dependencies.
-
-See the full report and remediation log in **[`docs/SECURITY.md`](docs/SECURITY.md)**.
-
----
-
 ## License
 
-Licensed under the [MIT License](LICENSE) — Copyright (c) 2026 Lorenzo (`lorenzohz`).  
-*Reminder: This repository is shared publicly as a private personal project showcase and comes with no warranties or commercial support.*
+Licensed under the [MIT License](LICENSE), Copyright (c) 2026 Lorenzo (`lorenzohz`).
