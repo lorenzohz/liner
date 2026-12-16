@@ -1,0 +1,136 @@
+<!--
+  LINER — Supabase Auth Email Template: Confirm Signup
+  Paste into: Supabase Dashboard -> Authentication -> Emails -> Confirm signup
+  Subject (copy-paste):
+  {{ if eq .Data.language "en" }}Confirm your LINER email · {{ .Token }}{{ else }}Confirme seu e-mail no LINER · {{ .Token }}{{ end }}
+-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>LINER</title>
+  </head>
+  <body style="margin:0;padding:0;background-color:#F5F4F0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#151412;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#F5F4F0;padding:32px 14px;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="max-width:520px;background-color:#FFFFFF;border:1px solid #D5D2C9;border-radius:20px;overflow:hidden;">
+            <!-- Signal Vermilion Top Spine -->
+            <tr>
+              <td style="height:6px;background-color:#E83A1E;font-size:0;line-height:0;">&nbsp;</td>
+            </tr>
+
+            <!-- Header Brand Bar -->
+            <tr>
+              <td style="padding:26px 28px 18px 28px;border-bottom:1px solid #ECE9E1;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td width="46" valign="middle">
+                      <img
+                        src="https://lorenzohzz-liner.expo.app/icon-192.png"
+                        alt="LINER"
+                        width="40"
+                        height="40"
+                        style="display:block;width:40px;height:40px;border-radius:10px;border:1px solid #D5D2C9;"
+                      />
+                    </td>
+                    <td valign="middle" style="padding-left:12px;">
+                      <div style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:18px;font-weight:900;letter-spacing:4px;color:#151412;line-height:1.1;">
+                        LINER
+                      </div>
+                      <div style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:10px;font-weight:700;letter-spacing:1.2px;color:#E83A1E;margin-top:3px;">
+                        {{ if eq .Data.language "en" }}DECK VERIFICATION · SIDE A{{ else }}VERIFICAÇÃO DE CONTA · LADO A{{ end }}
+                      </div>
+                    </td>
+                    <td align="right" valign="middle">
+                      <span style="display:inline-block;padding:4px 8px;border-radius:999px;background-color:#FFF7ED;border:1px solid #F59E0B;font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:10px;font-weight:800;color:#92400E;">
+                        HI-FI
+                      </span>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Main Content -->
+            <tr>
+              <td style="padding:26px 28px 22px 28px;">
+                {{ if eq .Data.language "en" }}
+                  <h1 style="margin:0 0 10px 0;font-size:21px;font-weight:800;letter-spacing:-0.3px;color:#151412;line-height:1.25;">
+                    Welcome to LINER{{ if .Data.display_name }}, {{ .Data.display_name }}{{ end }}!
+                  </h1>
+                  <p style="margin:0 0 22px 0;font-size:14.5px;line-height:1.6;color:#525049;">
+                    Confirm your email address to activate your vinyl &amp; CD crate, follow friends, and start writing liner notes.
+                  </p>
+                {{ else }}
+                  <h1 style="margin:0 0 10px 0;font-size:21px;font-weight:800;letter-spacing:-0.3px;color:#151412;line-height:1.25;">
+                    Boas-vindas ao LINER{{ if .Data.display_name }}, {{ .Data.display_name }}{{ end }}!
+                  </h1>
+                  <p style="margin:0 0 22px 0;font-size:14.5px;line-height:1.6;color:#525049;">
+                    Confirme seu e-mail para ativar sua estante de vinis e CDs, seguir amigos e começar a registrar suas liner notes.
+                  </p>
+                {{ end }}
+
+                <!-- Primary Signal Vermilion CTA -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin-bottom:22px;">
+                  <tr>
+                    <td align="center" style="border-radius:12px;background-color:#E83A1E;">
+                      <a
+                        href="{{ .ConfirmationURL }}"
+                        target="_blank"
+                        style="display:block;padding:15px 20px;font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:13px;font-weight:800;letter-spacing:1px;color:#FFFFFF;text-decoration:none;border-radius:12px;"
+                      >
+                        {{ if eq .Data.language "en" }}CONFIRM MY EMAIL &rarr;{{ else }}CONFIRMAR MEU E-MAIL &rarr;{{ end }}
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- VFD Verification Code Display -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#0C0C0E;border:1px solid #27272A;border-radius:14px;margin-bottom:20px;">
+                  <tr>
+                    <td style="padding:16px 18px;text-align:center;">
+                      <div style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:10px;font-weight:700;letter-spacing:1.4px;color:#A1A1AA;margin-bottom:8px;">
+                        {{ if eq .Data.language "en" }}OR ENTER THIS VERIFICATION CODE IN THE APP{{ else }}OU DIGITE ESTE CÓDIGO DE VERIFICAÇÃO NO APP{{ end }}
+                      </div>
+                      <div style="font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:26px;font-weight:900;letter-spacing:5px;color:#FBBF24;line-height:1.1;">
+                        {{ .Token }}
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Fallback Link -->
+                <p style="margin:0 0 8px 0;font-size:12px;line-height:1.55;color:#716E66;">
+                  {{ if eq .Data.language "en" }}
+                    Button not working? Copy and paste this link into your browser:
+                  {{ else }}
+                    O botão não funcionou? Copie e cole este link no seu navegador:
+                  {{ end }}
+                </p>
+                <p style="margin:0;font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:11px;line-height:1.5;word-break:break-all;color:#E83A1E;">
+                  <a href="{{ .ConfirmationURL }}" style="color:#E83A1E;text-decoration:underline;">{{ .ConfirmationURL }}</a>
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td style="padding:16px 28px 22px 28px;background-color:#FAF9F6;border-top:1px solid #ECE9E1;">
+                <p style="margin:0;font-size:11.5px;line-height:1.55;color:#78756E;">
+                  {{ if eq .Data.language "en" }}
+                    Sent to <strong>{{ .Email }}</strong>. If you didn&rsquo;t create a LINER account, you can safely ignore this message.
+                  {{ else }}
+                    Enviado para <strong>{{ .Email }}</strong>. Se você não criou uma conta no LINER, pode ignorar este e-mail com segurança.
+                  {{ end }}
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
